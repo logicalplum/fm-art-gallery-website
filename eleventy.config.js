@@ -1,11 +1,13 @@
+import LightningCSS from '@11tyrocks/eleventy-plugin-lightningcss'
+
 export default function (eleventyConfig) {
     eleventyConfig.setInputDirectory('src')
     eleventyConfig.setOutputDirectory('dist')
+    eleventyConfig.addPlugin(LightningCSS)
     eleventyConfig.addPassthroughCopy({
-        'src/assets': 'assets',
+        'src/assets/fonts': 'assets/fonts',
     })
     eleventyConfig.addPassthroughCopy({
-        'node_modules/tailwindcss-preflight/':
-            'assets/vendor/tailwindcss-preflight/',
+        'src/assets/images': 'assets/images',
     })
 }

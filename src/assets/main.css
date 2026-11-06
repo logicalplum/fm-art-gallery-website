@@ -1,13 +1,13 @@
-@import "./vendor/tailwindcss-preflight/preflight.css";
-@import "./styles/_fonts.css";
+@import "../../node_modules/tailwindcss-preflight/preflight.css";
+@import "./_fonts.css";
 
 :root {
-  --text-preset-1: 900 3.75rem/0.9 "Big Shoulder", sans-serif;
-  --text-preset-2: 900 3.4375rem/0.9 "Big Shoulder", sans-serif;
-  --text-preset-3: 900 3.125rem/0.9 "Big Shoulder", sans-serif;
-  --text-preset-4: 900 2.25rem/1 "Big Shoulder", sans-serif;
+  --text-preset-1: 900 3.75rem/0.9 "Big Shoulders", sans-serif;
+  --text-preset-2: 900 3.4375rem/0.9 "Big Shoulders", sans-serif;
+  --text-preset-3: 900 3.125rem/0.9 "Big Shoulders", sans-serif;
+  --text-preset-4: 900 2.25rem/1 "Big Shoulders", sans-serif;
   --text-preset-5: 300 1.375rem/1.4 "Outfit", sans-serif;
-  --text-preset-6: 800 1.25rem/1 "Big Shoulder", sans-serif;
+  --text-preset-6: 800 1.25rem/1 "Big Shoulders", sans-serif;
   --letter-spacing-preset-6: 0.182em;
   --text-preset-7: 300 1.125rem/1.4 "Outfit", sans-serif;
 }

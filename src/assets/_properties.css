@@ -1,0 +1,64 @@
+:root {
+  /* colors */
+  --white: #ffffff;
+  --gray-900: #151515;
+  --gray-700: #444444;
+  --gold-500: #d5966c;
+
+  /* spacing */
+  --spacing-0: 0;
+  --spacing-02: 0.125rem;
+  --spacing-04: 0.25rem;
+  --spacing-06: 0.375rem;
+  --spacing-08: 0.5rem;
+  --spacing-10: 0.625rem;
+  --spacing-12: 0.75rem;
+  --spacing-16: 1rem;
+  --spacing-20: 1.25rem;
+  --spacing-24: 1.5rem;
+  --spacing-32: 2rem;
+  --spacing-40: 2.5rem;
+  --spacing-48: 3rem;
+  --spacing-64: 4rem;
+  --spacing-80: 5rem;
+
+  /* corners */
+  --radius-0: 0;
+  --radius-4: 0.25rem;
+  --radius-6: 0.375rem;
+  --radius-8: 0.5rem;
+  --radius-10: 0.625rem;
+  --radius-12: 0.75rem;
+  --radius-16: 1rem;
+  --radius-20: 1.25rem;
+  --radius-24: 1.5rem;
+  --radius-full: 100rem;
+
+  /* typography */
+  --font-1: 900 3.75rem/0.9 "Big Shoulders", sans-serif;
+  --font-2: 900 3.4375rem/0.9 "Big Shoulders", sans-serif;
+  --font-3: 900 3.125rem/0.9 "Big Shoulders", sans-serif;
+  --font-4: 900 2.25rem/1 "Big Shoulders", sans-serif;
+  --font-5: 300 1.375rem/1.4 "Outfit", sans-serif;
+  --font-6: 800 1.25rem/1 "Big Shoulders", sans-serif;
+  --font-7: 300 1.125rem/1.4 "Outfit", sans-serif;
+
+  --letter-spacing-default: 0;
+  --letter-spacing-loose: 0.182em;
+}
+
+/* tablet */
+@media (min-width: 640px) {
+  :root {
+    --font-1: 900 4.375rem/0.9 "Big Shoulders", sans-serif;
+  }
+}
+
+/* desktop */
+@media (min-width: 1024px) {
+  :root {
+    --font-1: 900 6rem/0.9 "Big Shoulders", sans-serif;
+    --font-2: 900 4.375rem/1 "Big Shoulders", sans-serif;
+    --font-3: 900 3.75rem/1 "Big Shoulders", sans-serif;
+  }
+}

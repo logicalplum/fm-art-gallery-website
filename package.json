@@ -5,7 +5,8 @@
     "description": "A solution to the Frontend Mentor challenge [Art gallery website challenge on Frontend Mentor](https://www.frontendmentor.io/challenges/art-gallery-website-yVdrZlxyA).",
     "scripts": {
         "start": "eleventy --serve --watch",
-        "build": "eleventy"
+        "build": "rimraf dist && eleventy",
+        "clean": "rimraf dist"
     },
     "keywords": [],
     "author": "John F MacDonald",
@@ -28,6 +29,7 @@
         "@shopify/prettier-plugin-liquid": "^1.11.3",
         "lightningcss": "^1.33.0",
         "prettier": "^3.9.10",
+        "rimraf": "^6.1.4",
         "tailwindcss-preflight": "^1.1.1"
     }
 }

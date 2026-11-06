@@ -1,3 +1,6 @@
+{% if not theme %}
+  {% assign theme = "light" %}
+{% endif %}
 <!doctype html>
 <html lang="en">
   <head>
@@ -21,7 +24,10 @@
       <title>Modern Art Gallery</title>
     {% endif %}
   </head>
-  <body class="text-preset-5g">
-    {{ content }}
+  <body class="{{theme}} text-preset-5g">
+    <main>
+      {{ content }}
+    </main>
+    <footer></footer>
   </body>
 </html>

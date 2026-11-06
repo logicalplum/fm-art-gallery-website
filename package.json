@@ -1,0 +1,31 @@
+{
+    "name": "fm-art-gallery-website",
+    "version": "1.0.0",
+    "private": "true",
+    "description": "A solution to the Frontend Mentor challenge [Art gallery website challenge on Frontend Mentor](https://www.frontendmentor.io/challenges/art-gallery-website-yVdrZlxyA).",
+    "scripts": {
+        "start": "eleventy --serve --watch",
+        "build": "eleventy"
+    },
+    "keywords": [],
+    "author": "John F MacDonald",
+    "homepage": "https://github.com/logicalplum/fm-art-gallery-website#readme",
+    "repository": {
+        "type": "git",
+        "url": "https://github.com/logicalplum/fm-art-gallery-website"
+    },
+    "devEngines": {
+        "packageManager": {
+            "name": "npm",
+            "onFail": "error"
+        }
+    },
+    "packageManager": "npm@11.19.0",
+    "type": "module",
+    "devDependencies": {
+        "@11ty/eleventy": "^3.1.7",
+        "@shopify/prettier-plugin-liquid": "^1.11.3",
+        "prettier": "^3.9.10",
+        "tailwindcss-preflight": "^1.1.1"
+    }
+}

@@ -1,0 +1,40 @@
+{% assign mobile_name = '/assets/images/mobile/' | append: name %}
+{% assign tablet_name = '/assets/images/tablet/' | append: name %}
+{% assign desktop_name = '/assets/images/desktop/' | append: name %}
+{% assign ext = format | default: 'jpg' %}
+{% assign type = 'image/' | append: ext | replace: 'jpg', 'jpeg' %}
+{% # assumes .webp and @2x for all images %}
+<picture>
+  <source
+    media="(min-width: {{ site.breakpoint.desktop }})"
+    type="image/webp"
+    srcset="{{ desktop_name }}.webp, {{ desktop_name }}@2x.webp 2x"
+  />
+  <source
+    media="(min-width: {{ site.breakpoint.desktop }})"
+    type="{{ type }}"
+    srcset="{{ desktop_name }}.{{ ext }}, {{ desktop_name }}@2x.{{ ext }} 2x"
+  />
+  <source
+    media="(min-width: {{ site.breakpoint.tablet }})"
+    type="image/webp"
+    srcset="{{ tablet_name }}.webp, {{ tablet_name }}@2x.webp 2x"
+  />
+  <source
+    media="(min-width: {{ site.breakpoint.tablet }})"
+    type="{{ type }}"
+    srcset="{{ tablet_name }}.{{ ext }}, {{ tablet_name }}@2x.{{ ext }} 2x"
+  />
+  <source
+    type="image/webp"
+    srcset="{{ mobile_name }}.webp, {{ mobile_name }}@2x.webp 2x"
+  />
+  <source
+    type="{{ type }}"
+    srcset="{{ mobile_name }}.{{ ext }}, {{ mobile_name }}@2x.{{ ext }} 2x"
+  />
+  <img
+    src="{{ mobile_name }}@2x.{{ ext }}"
+    alt="{{ alt }}"
+  >
+</picture>

@@ -1,0 +1,26 @@
+.container {
+  padding-left: var(--spacing-16);
+  padding-right: var(--spacing-16);
+}
+
+.icon {
+  aspect-ratio: 1 / 1;
+}
+
+.logo {
+  aspect-ratio: 111 / 40;
+}
+
+@media (min-width: 640px) {
+  .container {
+    padding-left: var(--spacing-40);
+    padding-right: var(--spacing-40);
+  }
+}
+
+@media (min-width: 1024px) {
+  .container {
+    padding-left: 10vw;
+    padding-right: 10vw;
+  }
+}

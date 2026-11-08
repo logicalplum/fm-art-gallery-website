@@ -22,7 +22,7 @@
       <title>Modern Art Gallery</title>
     {% endif %}
   </head>
-  <body class="{{theme}} text-preset-5g">
+  <body class="{{theme}} {{ title | slugify }}">
     <main>
       {{ content }}
     </main>

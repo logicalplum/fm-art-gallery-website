@@ -11,11 +11,13 @@
   <div class="footer__social">
     <ul>
       {% for social in socials %}
-        <a href="{{ social.url }}" aria-label="{{ social.name }}">
-          <svg aria-hidden="true">
-            <use href="/assets/images/symbols.svg#{{ social.icon }}">
-          </svg>
-        </a>
+        <li>
+          <a href="{{ social.url }}" aria-label="{{ social.name }}">
+            <svg class="icon" aria-hidden="true">
+              <use href="/assets/images/symbols.svg#{{ social.icon }}">
+            </svg>
+          </a>
+        </li>
       {% endfor %}
     </ul>
   </div>

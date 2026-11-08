@@ -1,6 +1,75 @@
 @import "../../node_modules/tailwindcss-preflight/preflight.css";
 @import "./_properties.css";
 @import "./_typography.css";
+@import "./_global.css";
 
-body {
+/* Footer */
+
+.footer {
+  background: var(--gray-900);
+  color: var(--white);
+  padding-top: var(--spacing-48);
+  padding-bottom: var(--spacing-48);
+}
+
+/* .home .footer {
+  padding-left: var(--spacing-40);
+  padding-right: var(--spacing-40);
+} */
+
+.dark .footer {
+  background: var(--gold-500);
+  color: var(--gray-900);
+}
+
+.footer__title .logo {
+  width: 32.07%;
+}
+
+.footer__info {
+  font: var(--font-7);
+  margin-top: var(--spacing-40);
+}
+
+.footer__social {
+  margin-top: var(--spacing-40);
+
+  ul {
+    display: flex;
+    align-items: center;
+    gap: var(--spacing-20);
+  }
+
+  svg {
+    width: var(--spacing-20);
+  }
+}
+
+@media (min-width: 640px) {
+  .footer {
+    display: grid;
+    grid-template-columns: 174fr 276fr 238fr;
+    align-items: start;
+    
+  }
+
+  .footer__title .logo {
+    width: 62.318%;
+  }
+
+  .footer__info,
+  .footer__social {
+    margin: 0;
+  }
+
+  .footer__social {
+    justify-self: end;
+  }
+}
+
+@media (min-width: 1024px) {
+    .footer {
+        padding-top: var(--spacing-80);
+        padding-bottom: var(--spacing-80);
+    }
 }

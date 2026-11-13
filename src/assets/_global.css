@@ -11,14 +11,14 @@
   aspect-ratio: 111 / 40;
 }
 
-@media (min-width: 640px) {
+@media (width >= 640px) {
   .container {
     padding-left: var(--spacing-40);
     padding-right: var(--spacing-40);
   }
 }
 
-@media (min-width: 1024px) {
+@media (width >= 1024px) {
   .container {
     padding-left: 10vw;
     padding-right: 10vw;

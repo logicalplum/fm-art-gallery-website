@@ -1,5 +1,5 @@
-@import "../../node_modules/tailwindcss-preflight/preflight.css";
-@import "./_properties.css";
-@import "./_typography.css";
-@import "./_global.css";
-@import "./_footer.css";
+@import url("../../node_modules/tailwindcss-preflight/preflight.css");
+@import url("./_properties.css");
+@import url("./_typography.css");
+@import url("./_global.css");
+@import url("./_footer.css");

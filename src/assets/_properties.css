@@ -1,8 +1,8 @@
 :root {
   /* colors */
-  --white: #ffffff;
+  --white: #fff;
   --gray-900: #151515;
-  --gray-700: #444444;
+  --gray-700: #444;
   --gold-500: #d5966c;
 
   /* spacing */
@@ -43,20 +43,19 @@
   --font-5: 300 1.375rem/1.4 "Outfit", sans-serif;
   --font-6: 800 1.25rem/1 "Big Shoulders", sans-serif;
   --font-7: 300 1.125rem/1.4 "Outfit", sans-serif;
-
   --letter-spacing-default: 0;
   --letter-spacing-loose: 0.182em;
 }
 
 /* tablet */
-@media (min-width: 640px) {
+@media (width >= 640px) {
   :root {
     --font-1: 900 4.375rem/0.9 "Big Shoulders", sans-serif;
   }
 }
 
 /* desktop */
-@media (min-width: 1024px) {
+@media (width >= 1024px) {
   :root {
     --font-1: 900 6rem/0.9 "Big Shoulders", sans-serif;
     --font-2: 900 4.375rem/1 "Big Shoulders", sans-serif;

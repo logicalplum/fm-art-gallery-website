@@ -41,7 +41,7 @@
   }
 }
 
-@media (min-width: 640px) {
+@media (width >= 640px) {
   .footer {
     display: grid;
     grid-template-columns: 174fr 276fr 238fr;
@@ -63,7 +63,7 @@
   }
 }
 
-@media (min-width: 1024px) {
+@media (width >= 1024px) {
     .footer {
         padding-top: var(--spacing-80);
         padding-bottom: var(--spacing-80);

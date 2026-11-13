@@ -20,6 +20,7 @@ npm-debug.log*
 
 # Testing
 /coverage
+.playwright-mcp
 
 # Production
 /build

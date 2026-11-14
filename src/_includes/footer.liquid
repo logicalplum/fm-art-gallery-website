@@ -1,24 +1,29 @@
-<footer class="container footer">
-  <div class="footer__title">
-    <svg class="logo">
-      <use href="/assets/images/symbols.svg#logo"></use>
-    </svg>
-  </div>
-  <div class="footer__info">
-    The Modern Art Gallery is free to all visitors and open seven days a week from 8am to 9pm. Find us at 99 King
-    Street, Newport, USA.
-  </div>
-  <div class="footer__social">
-    <ul>
-      {% for social in socials %}
-        <li>
-          <a href="{{ social.url }}" aria-label="{{ social.name }}">
-            <svg class="icon" aria-hidden="true">
-              <use href="/assets/images/symbols.svg#{{ social.icon }}">
-            </svg>
-          </a>
-        </li>
-      {% endfor %}
-    </ul>
+<footer class="footer">
+  <div class="container">
+    <section class="content">
+      <h2>
+        <span class="visually-hidden">Modern Art Gallery Admission and Hours</span>
+        <svg class="logo" aria-hidden="true">
+          <use href="/assets/images/symbols.svg#logo"></use>
+        </svg>
+      </h2>
+      <div class="prose">
+        The Modern Art Gallery is free to all visitors and open seven days a week from 8am to 9pm. Find us at 99 King
+        Street, Newport, USA.
+      </div>
+    </section>
+    <nav class="social" aria-label="Social Media">
+      <ul>
+        {% for social in socials %}
+          <li>
+            <a href="{{ social.url }}" aria-label="{{ social.name }}">
+              <svg class="icon" aria-hidden="true">
+                <use href="/assets/images/symbols.svg#{{ social.icon }}" />
+              </svg>
+            </a>
+          </li>
+        {% endfor %}
+      </ul>
+    </nav>
   </div>
 </footer>

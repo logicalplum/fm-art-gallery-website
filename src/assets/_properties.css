@@ -36,15 +36,15 @@
   --radius-full: 100rem;
 
   /* typography */
-  --font-1: 900 3.75rem/0.9 "Big Shoulders", sans-serif;
-  --font-2: 900 3.4375rem/0.9 "Big Shoulders", sans-serif;
-  --font-3: 900 3.125rem/0.9 "Big Shoulders", sans-serif;
-  --font-4: 900 2.25rem/1 "Big Shoulders", sans-serif;
+  --font-1: 900 3.75rem/0.9 "Big Shoulders Display", sans-serif;
+  --font-2: 900 3.4375rem/0.9 "Big Shoulders Display", sans-serif;
+  --font-3: 900 3.125rem/0.9 "Big Shoulders Display", sans-serif;
+  --font-4: 900 2.25rem/1 "Big Shoulders Display", sans-serif;
   --font-5: 300 1.375rem/1.4 "Outfit", sans-serif;
-  --font-6: 800 1.25rem/1 "Big Shoulders", sans-serif;
+  --font-6: 800 1.25rem/1 "Big Shoulders Display", sans-serif;
   --font-7: 300 1.125rem/1.4 "Outfit", sans-serif;
   --letter-spacing-default: 0;
-  --letter-spacing-loose: 0.182em;
+  --letter-spacing-loose: 0.181818em;
 
   /* container */
   --container-vw: calc(100vw * 343 / 375);
@@ -58,7 +58,7 @@
 /* tablet */
 @media (--tablet) {
   :root {
-    --font-1: 900 4.375rem/0.9 "Big Shoulders", sans-serif;
+    --font-1: 900 4.375rem/0.9 "Big Shoulders Display", sans-serif;
     --container-vw: calc(100vw * 688 / 768);
     --container-cap: calc(1110rem / 16);
   }
@@ -67,8 +67,8 @@
 /* desktop */
 @media (--desktop) {
   :root {
-    --font-1: 900 6rem/0.9 "Big Shoulders", sans-serif;
-    --font-2: 900 4.375rem/1 "Big Shoulders", sans-serif;
-    --font-3: 900 3.75rem/1 "Big Shoulders", sans-serif;
+    --font-1: 900 6rem/0.9 "Big Shoulders Display", sans-serif;
+    --font-2: 900 4.375rem/1 "Big Shoulders Display", sans-serif;
+    --font-3: 900 3.75rem/1 "Big Shoulders Display", sans-serif;
   }
 }

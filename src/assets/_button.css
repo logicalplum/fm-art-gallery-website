@@ -1,0 +1,41 @@
+.button {
+  --width-8: 0.5rem;
+  --width-56: 3.5rem;
+  --width-72: 4.5rem;
+  --width-260: 16.25rem;
+
+  display: flex;
+  width: var(--width-260);
+  height: var(--width-72);
+  align-items: stretch;
+  font: var(--font-6);
+  letter-spacing: var(--letter-spacing-loose);
+  text-transform: uppercase;
+
+  &.reverse {
+    flex-direction: row-reverse;
+  }
+
+  & .name {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    background: var(--gray-900);
+    color: var(--white);
+  }
+
+  & .arrow {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: var(--width-56);
+    flex: none;
+    color: var(--white);
+    background: var(--gold-500);
+
+    & svg {
+      aspect-ratio: 24 / 10;
+    }
+  }
+}

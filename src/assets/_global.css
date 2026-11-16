@@ -1,6 +1,9 @@
 img,
+picture,
 svg {
-  max-width: 100%;
+  display: block;
+  width: 100%;
+  height: auto;
 }
 
 .container {
@@ -21,8 +24,15 @@ svg {
   aspect-ratio: 111 / 40;
 }
 
+.dark {
+  color: var(--white);
+  background: var(--gray-900);
+}
+
+p,
 .prose {
   max-width: 50ch;
+  font: var(--font-7);
 }
 
 .visually-hidden {

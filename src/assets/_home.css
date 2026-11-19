@@ -21,35 +21,36 @@
   }
 }
 
-.grid {
-  display: grid;
-  gap: var(--spacing-16);
-  align-items: stretch;
+.gallery {
   margin: var(--spacing-100) 0;
+
+  & .heading {
+    font: var(--font-3);
+    text-transform: uppercase;
+    margin-bottom: var(--spacing-24);
+  }
+}
+
+.gallery-top {
+  display: flex;
+  flex-direction: column-reverse;
+  gap: var(--spacing-24);
+  align-items: stretch;
+  margin-bottom: var(--spacing-32);
 
   & .intro {
     display: flex;
     flex-direction: column;
     justify-content: space-between;
-    gap: var(--spacing-24);
-    padding-top: var(--spacing-08);
-    padding-bottom: var(--spacing-16);
   }
+}
 
-  & .heading {
-    font: var(--font-3);
-    text-transform: uppercase;
-  }
+.gallery-bottom {
+  display: grid;
+  gap: var(--spacing-16);
 
   & .come {
     padding: var(--spacing-48) var(--spacing-24);
-
-    & .heading {
-      margin-bottom: var(--spacing-24);
-    }
-  }
-
-  & .image-grid-1 {
-    order: -1;
   }
 }
+

@@ -29,38 +29,3 @@
   font-style: normal;
   font-display: swap;
 }
-
-.text-preset-1 {
-  font: var(--font-1, initial);
-  letter-spacing: var(--letter-spacing-default, initial);
-}
-
-.text-preset-2 {
-  font: var(--font-2, initial);
-  letter-spacing: var(--letter-spacing-default, initial);
-}
-
-.text-preset-3 {
-  font: var(--font-3, initial);
-  letter-spacing: var(--letter-spacing-default, initial);
-}
-
-.text-preset-4 {
-  font: var(--font-4, initial);
-  letter-spacing: var(--letter-spacing-default, initial);
-}
-
-.text-preset-5 {
-  font: var(--font-5, initial);
-  letter-spacing: var(--letter-spacing-default, initial);
-}
-
-.text-preset-6 {
-  font: var(--font-6, initial);
-  letter-spacing: var(--letter-spacing-loose, initial);
-}
-
-.text-preset-7 {
-  font: var(--font-7, initial);
-  letter-spacing: var(--letter-spacing-default, initial);
-}

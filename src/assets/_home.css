@@ -1,28 +1,33 @@
 .header {
   width: 100%;
+  min-height: fit-content;
+  margin-bottom: var(--spacing-100);
 
-  & .container {
-    display: grid;
-    gap: var(--spacing-32);
-    margin-top: var(--spacing-32);
+  & .hero {
+    width: 100%;
+    margin-bottom: var(--spacing-32);
 
-    & .title {
-      max-width: 10ch;
-      font: var(--font-1);
-      text-transform: uppercase;
+    .inverter,
+    .spacer {
+      width: 0;
     }
+  }
 
-    & .info {
-      & .prose {
-        font: var(--font-7);
-        margin-bottom: var(--spacing-32);
-      }
+  & .title {
+    width: min(80%, 20rem);
+    margin-bottom: clamp(var(--spacing-32), 16vw, var(--spacing-48));
+  }
+
+  & .info {
+    & .prose {
+      color: var(--gray-700);
+      margin-bottom: clamp(var(--spacing-32), 16vw, var(--spacing-64));
     }
   }
 }
 
 .gallery {
-  margin: var(--spacing-100) 0;
+  margin-bottom: var(--spacing-100);
 
   & .heading {
     font: var(--font-3);
@@ -50,7 +55,168 @@
   gap: var(--spacing-16);
 
   & .come {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
     padding: var(--spacing-48) var(--spacing-24);
   }
 }
 
+@media (--tablet) {
+  .header {
+    --image-width: calc(100vw * 437 / 768);
+    --image-height: calc(700 * var(--image-width) / 437);
+
+    margin-bottom: var(--spacing-120);
+
+    & .hero {
+      position: absolute;
+      top: 0;
+      margin-bottom: 0;
+
+      & img {
+        width: var(--image-width);
+      }
+    }
+
+    & .container {
+      display: flex;
+      justify-content: flex-end;
+      align-items: center;
+      height: var(--image-height);
+    }
+
+    & hgroup {
+      width: calc(100vw * 339 / 768);
+    }
+
+    & .title {
+      width: min(100%, 26.56rem);
+    }
+  }
+
+  .gallery-top {
+    width: 100%;
+    flex-direction: row;
+    justify-content: space-between;
+
+    & .intro {
+      flex-basis: calc(100vw * 223 / 768);
+      justify-content: space-between;
+    }
+
+    & .your-day-break {
+      display: none;
+    }
+
+    & .image-grid-1 {
+      flex: none;
+      width: calc(100vw * 398 / 768);
+    }
+  }
+
+  .gallery-bottom {
+    grid-template-columns: auto calc(100vw * 280 / 768);
+    grid-template-rows: calc(100vw * 313 / 768) auto;
+    grid-auto-flow: dense;
+    gap: var(--spacing-12);
+    align-items: stretch;
+
+    & .image-grid-2 {
+      grid-row: 1 / span 2;
+    }
+  }
+}
+
+@media (--md) {
+  .gallery-top {
+    & .intro {
+      flex-basis: calc(100% * 350 / 1110);
+      justify-content: center;
+    }
+
+    & .image-grid-1 {
+      flex: none;
+      width: calc(100% * 635 / 1110);
+    }
+  }
+}
+
+@media (--desktop) {
+  .header {
+    --image-height: var(--length-800);
+    --image-width: auto;
+
+    isolation: isolate;
+
+    & .hero {
+      display: grid;
+      grid-template-columns: 1fr max-content 1fr;
+      width: 100%;
+      height: var(--image-height);
+      background: var(--white);
+
+      & .inverter {
+        width: auto;
+        background: var(--white);
+        mix-blend-mode: difference;
+        z-index: 10;
+      }
+
+      & .spacer {
+        width: auto;
+      }
+    }
+
+    & .container {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    & hgroup {
+      display: flex;
+      justify-content: space-between;
+      width: 100%;
+      height: var(--length-360);
+      margin-top: -4.5rem;
+      z-index: 1;
+    }
+
+    & .title {
+      align-self: start;
+      width: calc(41%);
+      margin-top: 0;
+      margin-bottom: 0;
+      background-blend-mode: difference;
+    }
+
+    & .info {
+      align-self: end;
+      width: calc(100% * 350 / 1110);
+
+      & .prose {
+        margin-bottom: var(--spacing-64);
+      }
+    }
+  }
+
+  .gallery-bottom {
+    /* grid based on image-grid-3 relative size to grid container */
+    grid-template-columns: auto calc(100% * 445 / 1110);
+    grid-template-rows: calc(100% * 313 / 720) auto;
+    gap: var(--spacing-32);
+
+    & .image-grid-2 {
+      picture {
+        height: 100%;
+      }
+
+      img {
+        width: auto;
+        height: 100%;
+        object-fit: cover;
+      }
+    }
+  }
+}

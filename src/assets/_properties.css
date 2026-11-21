@@ -23,6 +23,13 @@
   --spacing-64: 4rem;
   --spacing-80: 5rem;
   --spacing-100: 6.25rem;
+  --spacing-120: 7.5rem;
+  --length-313: 19.5625rem;
+  --length-350: 21.875rem;
+  --length-360: 22.5rem;
+  --length-445: 27.8125rem;
+  --length-800: 50rem;
+  --length-1110: 69.375rem;
 
   /* corners */
   --radius-0: 0;
@@ -47,28 +54,46 @@
   --letter-spacing-default: 0;
   --letter-spacing-loose: 0.181818em;
 
+  /* logo */
+  --logo-aspect-ratio: 2.775;
+
   /* container */
   --container-vw: calc(100vw * 343 / 375);
   --container-cap: calc(40rem * 688 / 768);
+
+  /* breakpoints */
+  --breakpoint-tablet: 48rem;
+  --breakpoint-desktop: 78rem;
 }
 
-@custom-media --mobile (width < 40rem);
-@custom-media --tablet (min-width: 40rem);
+@custom-media --sm (min-width: 40rem);
+@custom-media --mobile (width < 48rem);
+@custom-media --tablet (min-width: 48rem);
+@custom-media --md (min-width: 60rem);
 @custom-media --desktop (min-width: 64rem);
+@custom-media --xl (min-width: 78rem);
 
 /* tablet */
-@media (--tablet) {
+@media (--sm) {
   :root {
-    --font-1: 900 4.375rem/0.9 "Big Shoulders Display", sans-serif;
+    --font-1: 900 min(10vw, 4.375rem)/0.9 "Big Shoulders Display", sans-serif;
     --container-vw: calc(100vw * 688 / 768);
     --container-cap: calc(1110rem / 16);
+  }
+}
+
+@media (--tablet) {
+  :root {
+    --font-3:
+      900 clamp(3.125rem, 6.5vw, 3.75rem)/0.9 "Big Shoulders Display",
+      sans-serif;
   }
 }
 
 /* desktop */
 @media (--desktop) {
   :root {
-    --font-1: 900 6rem/0.9 "Big Shoulders Display", sans-serif;
+    --font-1: 900 min(7.5vw, 6rem)/0.9 "Big Shoulders Display", sans-serif;
     --font-2: 900 4.375rem/1 "Big Shoulders Display", sans-serif;
     --font-3: 900 3.75rem/1 "Big Shoulders Display", sans-serif;
   }

@@ -31,7 +31,7 @@ svg {
 
 p,
 .prose {
-  max-width: 40ch;
+  max-width: 42ch;
   font: var(--font-7);
 }
 
@@ -48,6 +48,7 @@ p,
 }
 
 @media (--desktop) {
+  p,
   .prose {
     font: var(--font-5);
   }

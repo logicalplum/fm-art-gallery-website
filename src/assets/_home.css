@@ -1,16 +1,10 @@
 .header {
   width: 100%;
-  min-height: fit-content;
   margin-bottom: var(--spacing-100);
 
   & .hero {
     width: 100%;
     margin-bottom: var(--spacing-32);
-
-    .inverter,
-    .spacer {
-      width: 0;
-    }
   }
 
   & .heading {
@@ -18,10 +12,8 @@
     margin-bottom: clamp(var(--spacing-32), 16vw, var(--spacing-48));
   }
 
-  & .heading-body {
-    & .prose {
-      margin-bottom: clamp(var(--spacing-32), 16vw, var(--spacing-64));
-    }
+  & .prose {
+    margin-bottom: clamp(var(--spacing-32), 16vw, var(--spacing-64));
   }
 }
 
@@ -170,10 +162,9 @@
 
     & .heading {
       align-self: start;
-      width: calc(41%);
+      width: 41%;
       margin-top: 0;
       margin-bottom: 0;
-      background-blend-mode: difference;
     }
 
     & .heading-body {

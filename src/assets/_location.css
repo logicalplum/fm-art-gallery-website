@@ -38,10 +38,7 @@
     text-transform: uppercase;
   }
 
-  & .city {
-    margin-top: var(--spacing-20);
-  }
-
+  & .city,
   & .text {
     margin-top: var(--spacing-20);
   }

@@ -38,14 +38,8 @@ p,
 .container {
   position: relative;
   width: min(var(--container-vw), var(--container-cap));
-  padding-left: 0;
-  padding-right: 0;
   margin-left: auto;
   margin-right: auto;
-}
-
-.icon {
-  aspect-ratio: 1 / 1;
 }
 
 .logo {

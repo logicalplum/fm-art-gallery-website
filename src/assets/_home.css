@@ -128,20 +128,6 @@
   }
 }
 
-@media (--md) {
-  .gallery-top {
-    & .intro {
-      flex-basis: calc(100% * 350 / 1110);
-      justify-content: center;
-    }
-
-    & .image-grid-1 {
-      flex: none;
-      width: calc(100% * 635 / 1110);
-    }
-  }
-}
-
 @media (--desktop) {
   .header {
     --image-height: var(--length-800);
@@ -198,6 +184,18 @@
       & .prose {
         margin-bottom: var(--spacing-64);
       }
+    }
+  }
+
+  .gallery-top {
+    & .intro {
+      flex-basis: calc(100% * 350 / 1110);
+      justify-content: center;
+    }
+
+    & .image-grid-1 {
+      flex: none;
+      width: calc(100% * 635 / 1110);
     }
   }
 

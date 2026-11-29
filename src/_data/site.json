@@ -1,7 +1,6 @@
 {
   "breakpoint": {
-    "mobile": "40rem",
-    "tablet": "48rem",
-    "desktop": "64rem"
+    "tablet": "40rem",
+    "desktop": "60rem"
   }
 }

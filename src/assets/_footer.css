@@ -63,7 +63,7 @@
   }
 }
 
-@media (--sm) {
+@media (--tablet) {
   .footer {
     /* padding */
     padding-top: clamp(

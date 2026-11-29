@@ -6,6 +6,35 @@ svg {
   height: auto;
 }
 
+p,
+.prose {
+  max-width: 42ch;
+  font: var(--font-7);
+}
+
+:where(:not(.dark)) {
+  & .heading {
+    color: var(--gray-900);
+  }
+
+  & .prose {
+    color: var(--gray-700);
+  }
+}
+
+:where(.dark) {
+  background: var(--gray-900);
+  color: var(--white);
+
+  & .heading {
+    color: var(--white);
+  }
+
+  & .prose {
+    color: var(--white);
+  }
+}
+
 .container {
   position: relative;
   width: min(var(--container-vw), var(--container-cap));
@@ -22,17 +51,6 @@ svg {
 .logo {
   width: 100%;
   aspect-ratio: 111 / 40;
-}
-
-.dark {
-  color: var(--white);
-  background: var(--gray-900);
-}
-
-p,
-.prose {
-  max-width: 42ch;
-  font: var(--font-7);
 }
 
 .visually-hidden {

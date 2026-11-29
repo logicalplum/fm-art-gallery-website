@@ -31,7 +31,7 @@
   & .prose {
     flex: none;
     width: 100%;
-    font: var(--font-7);
+    color: var(--white);
   }
 
   & .social {
@@ -49,9 +49,11 @@
   }
 }
 
-.location {
-  & .footer {
-    background: var(--gold-500);
+.location .footer {
+  background: var(--gold-500);
+  color: var(--gray-900);
+
+  & .prose {
     color: var(--gray-900);
   }
 }

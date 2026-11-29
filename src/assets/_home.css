@@ -20,7 +20,6 @@
 
   & .heading-body {
     & .prose {
-      color: var(--gray-700);
       margin-bottom: clamp(var(--spacing-32), 16vw, var(--spacing-64));
     }
   }

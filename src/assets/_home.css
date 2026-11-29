@@ -86,7 +86,7 @@
       height: var(--image-height);
     }
 
-    & hgroup {
+    & .heading-group {
       width: calc(100vw * 339 / 768);
     }
 
@@ -174,7 +174,7 @@
       align-items: center;
     }
 
-    & hgroup {
+    & .heading-group {
       display: flex;
       justify-content: space-between;
       width: 100%;

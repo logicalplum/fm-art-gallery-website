@@ -2,79 +2,84 @@
 layout: layout.liquid
 title: Home
 ---
-<header class="header">
-  <div class="hero">
-    <div class="inverter"></div>
-    {%
-      include ./picture.liquid, name: 'image-hero', alt: 'Two gallery
-      visitors admire a large portrait of an elderly woman wearing glasses'
-    %}
-    <div class="spacer"></div>
-  </div>
-  <div class="container">
-    <div class="heading-group">
-      <h1 class="heading">
-        <span class="visually-hidden">Modern Art Gallery</span>
-        <svg class="logo" aria-hidden="true">
-          <use href="/assets/images/symbols.svg#logo"></use>
-        </svg>
-      </h1>
-      <div class="heading-body">
-        <div class="prose">
-          The arts in the collection of the Modern Art Gallery all started from a spark of inspiration. Will these
-          pieces inspire you? Visit us and find out.
+<main>
+  <header class="header">
+    <div class="hero">
+      <div class="inverter"></div>
+      {%
+        include ./picture.liquid, name: 'image-hero', alt: 'Two gallery
+        visitors admire a large portrait of an elderly woman wearing glasses'
+      %}
+      <div class="spacer"></div>
+    </div>
+    <div class="container">
+      <div class="heading-group">
+        <h1 class="heading">
+          <span class="visually-hidden">Modern Art Gallery</span>
+          <svg class="logo" aria-hidden="true">
+            <use href="/assets/images/symbols.svg#logo"></use>
+          </svg>
+        </h1>
+        <div class="heading-body">
+          <div class="prose">
+            The arts in the collection of the Modern Art Gallery all started from a spark of inspiration. Will these
+            pieces inspire you? Visit us and find out.
+          </div>
+          <nav aria-label="page">
+            {% include button, label: 'Our Location', route: '/location' %}
+          </nav>
         </div>
-        <nav aria-label="page">
-          {% include button, label: 'Our Location', route: '/location' %}
-        </nav>
       </div>
     </div>
-  </div>
-</header>
+  </header>
 
-<div class="container">
-  <section class="gallery">
-    <div class="gallery-top">
-      <header class="intro">
-        <h2 class="heading">
-          Your day<br class="your-day-break">
-          at the gallery
-        </h2>
-        <p class="prose">
-          Wander through our distinct collections and find new insights about our artists. Dive into the details of
-          their creative process.
-        </p>
-      </header>
-      <div class="image-grid-1">
-        {% include picture.liquid,
-          name: 'image-grid-1',
-          format: 'jpg',
-          alt: 'Gallery view of several abstract art works in the style of Afro-Brazilian
+  <div class="container">
+    <section class="gallery">
+      <div class="gallery-top">
+        <header class="intro">
+          <h2 class="heading">
+            Your day<br class="your-day-break">
+            at the gallery
+          </h2>
+          <p class="prose">
+            Wander through our distinct collections and find new insights about our artists. Dive into the details of
+            their creative process.
+          </p>
+        </header>
+        <div class="image-grid-1">
+          {% include picture.liquid,
+            name: 'image-grid-1',
+            format: 'jpg',
+            alt: 'Gallery view of several abstract art works in the style of Afro-Brazilian
                     modernism'
-        %}
-      </div>
-    </div>
-    <div class="gallery-bottom">
-      <div class="image-grid-2">
-        {% include picture.liquid,
-          name: 'image-grid-2',
-          format: 'jpg',
-          alt: 'A modernistic wooden bench invites visitors to sit and admire an abstract artwork'
-        %}
-      </div>
-      <div class="image-grid-3">
-        {% include picture.liquid,
-          name: 'image-grid-3',
-          format: 'jpg',
-          alt: 'Several visitors standing in the gallery loft, admiring the art works'
-        %}
-      </div>
-      <div class="dark">
-        <div class="be-inspired">
-          <h3 class="heading">Come & be inspired</h3>
-          <p class="prose">We’re excited to welcome you to our gallery and see how our collections influence you.</p>
+          %}
         </div>
       </div>
-    </div>
-  </section>
-</div>
+      <div class="gallery-bottom">
+        <div class="image-grid-2">
+          {% include picture.liquid,
+            name: 'image-grid-2',
+            format: 'jpg',
+            alt: 'A modernistic wooden bench invites visitors to sit and admire an abstract artwork'
+          %}
+        </div>
+        <div class="image-grid-3">
+          {% include picture.liquid,
+            name: 'image-grid-3',
+            format: 'jpg',
+            alt: 'Several visitors standing in the gallery loft, admiring the art works'
+          %}
+        </div>
+        <div class="dark">
+          <div class="be-inspired">
+            <h3 class="heading">Come & be inspired</h3>
+            <p class="prose">We’re excited to welcome you to our gallery and see how our collections influence you.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </div>
+</main>
+<footer class="footer dark">
+  {% include footer %}
+</footer>

@@ -38,6 +38,7 @@
   --container-cap: calc(40rem * 688 / 768);
 }
 
+/* breakpoints -- update _data/site.json when changing */
 @custom-media --mobile (width < 40rem);
 @custom-media --tablet (min-width: 40rem);
 @custom-media --desktop (min-width: 60rem);

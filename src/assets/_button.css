@@ -1,12 +1,8 @@
 .button {
-  --width-8: 0.5rem;
-  --width-56: 3.5rem;
-  --width-72: 4.5rem;
-  --width-260: 16.25rem;
 
   display: flex;
-  width: var(--width-260);
-  height: var(--width-72);
+  width: var(--length-260);
+  height: var(--length-72);
   align-items: stretch;
   font: var(--font-6);
   letter-spacing: var(--letter-spacing-loose);
@@ -29,7 +25,7 @@
     display: flex;
     align-items: center;
     justify-content: center;
-    width: var(--width-56);
+    width: var(--length-56);
     flex: none;
     color: var(--white);
     background: var(--gold-500);

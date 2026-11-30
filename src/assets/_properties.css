@@ -5,24 +5,20 @@
   --gray-700: #444;
   --gold-500: #d5966c;
 
-  /* spacing */
-  --spacing-10: 0.625rem;
-  --spacing-12: 0.75rem;
-  --spacing-16: 1rem;
-  --spacing-20: 1.25rem;
-  --spacing-24: 1.5rem;
-  --spacing-32: 2rem;
-  --spacing-40: 2.5rem;
-  --spacing-48: 3rem;
-  --spacing-64: 4rem;
-  --spacing-80: 5rem;
-  --spacing-100: 6.25rem;
-  --spacing-120: 7.5rem;
-  --spacing-130: 8.125rem;
-  --length-350: 21.875rem;
-  --length-360: 22.5rem;
-  --length-540: 33.75rem;
-  --length-800: 50rem;
+  /* common dimensions */
+  --length-8: 0.5rem;
+  --length-10: 0.625rem;
+  --length-12: 0.75rem;
+  --length-16: 1rem;
+  --length-20: 1.25rem;
+  --length-24: 1.5rem;
+  --length-32: 2rem;
+  --length-40: 2.5rem;
+  --length-48: 3rem;
+  --length-56: 3.5rem;
+  --length-64: 4rem;
+  --length-72: 4.5rem;
+  --length-80: 5rem;
 
   /* typography */
   --font-2: 900 3.4375rem/0.9 "Big Shoulders Display", sans-serif;

@@ -1,28 +1,27 @@
 /* Footer */
 
 .footer {
-  --width-20: 1.25rem;
-  --width-110: 6.875rem;
-  --width-160: 10rem;
-  --width-430: 26.875rem;
-  --width-730: 45.625rem;
+  --length-110: 6.875rem;
+  --length-160: 10rem;
+  --length-430: 26.875rem;
+  --length-730: 45.625rem;
 
-  padding-top: var(--spacing-48);
-  padding-bottom: var(--spacing-48);
+  padding-top: var(--length-48);
+  padding-bottom: var(--length-48);
 
   & .container {
     display: grid;
-    gap: var(--spacing-40);
+    gap: var(--length-40);
   }
 
   & .content {
     display: grid;
-    gap: var(--spacing-40);
+    gap: var(--length-40);
     width: 100%;
   }
 
   & h2 {
-    width: var(--width-110);
+    width: var(--length-110);
   }
 
   & .prose {
@@ -33,19 +32,19 @@
     & ul {
       display: flex;
       align-items: center;
-      gap: var(--spacing-20);
+      gap: var(--length-20);
     }
 
     & svg {
-      width: var(--width-20);
+      width: var(--length-20);
     }
   }
 }
 
 @media (--mobile) {
   .home .footer .container {
-    padding-left: var(--spacing-24);
-    padding-right: var(--spacing-24);
+    padding-left: var(--length-24);
+    padding-right: var(--length-24);
   }
 }
 
@@ -53,14 +52,14 @@
   .footer {
     /* padding */
     padding-top: clamp(
-      var(--spacing-48),
+      var(--length-48),
       calc(100vw * 48 / 768),
-      var(--spacing-80)
+      var(--length-80)
     );
     padding-bottom: clamp(
-      var(--spacing-48),
+      var(--length-48),
       calc(100vw * 60 / 768),
-      var(--spacing-80)
+      var(--length-80)
     );
 
     & .container {
@@ -78,21 +77,21 @@
       justify-content: space-between;
       gap: initial;
       width: calc(100vw * 450 / 768);
-      max-width: var(--width-730);
+      max-width: var(--length-730);
 
       & h2 {
         flex: none;
         width: clamp(
-          var(--width-110),
+          var(--length-110),
           calc(100vw * 110 / 768),
-          var(--width-160)
+          var(--length-160)
         );
       }
 
       & .prose {
         flex: none;
         width: calc(100vw * 276 / 768);
-        max-width: var(--width-430);
+        max-width: var(--length-430);
       }
     }
   }

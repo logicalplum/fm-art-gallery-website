@@ -1,38 +1,45 @@
+.home {
+  --length-100: 6.25rem;
+  --length-120: 7.5rem;
+  --length-360: 22.5rem;
+  --length-800: 50rem;
+}
+
 .header {
   width: 100%;
-  margin-bottom: var(--spacing-100);
+  margin-bottom: var(--length-100);
 
   & .hero {
     width: 100%;
-    margin-bottom: var(--spacing-32);
+    margin-bottom: var(--length-32);
   }
 
   & .heading {
     width: min(80%, 20rem);
-    margin-bottom: clamp(var(--spacing-32), 16vw, var(--spacing-48));
+    margin-bottom: clamp(var(--length-32), 16vw, var(--length-48));
   }
 
   & .prose {
-    margin-bottom: clamp(var(--spacing-32), 16vw, var(--spacing-64));
+    margin-bottom: clamp(var(--length-32), 16vw, var(--length-64));
   }
 }
 
 .gallery {
-  margin-bottom: var(--spacing-100);
+  margin-bottom: var(--length-100);
 
   & .heading {
     font: var(--font-3);
     text-transform: uppercase;
-    margin-bottom: var(--spacing-24);
+    margin-bottom: var(--length-24);
   }
 }
 
 .gallery-top {
   display: flex;
   flex-direction: column-reverse;
-  gap: var(--spacing-24);
+  gap: var(--length-24);
   align-items: stretch;
-  margin-bottom: var(--spacing-32);
+  margin-bottom: var(--length-32);
 
   & .intro {
     display: flex;
@@ -43,13 +50,13 @@
 
 .gallery-bottom {
   display: grid;
-  gap: var(--spacing-16);
+  gap: var(--length-16);
 
   & .be-inspired {
     display: flex;
     flex-direction: column;
     justify-content: center;
-    padding: var(--spacing-48) var(--spacing-24);
+    padding: var(--length-48) var(--length-24);
   }
 }
 
@@ -58,7 +65,7 @@
     --image-width: calc(100vw * 437 / 768);
     --image-height: calc(700 * var(--image-width) / 437);
 
-    margin-bottom: var(--spacing-120);
+    margin-bottom: var(--length-120);
 
     & .hero {
       position: absolute;
@@ -110,7 +117,7 @@
     grid-template-columns: auto calc(100vw * 280 / 768);
     grid-template-rows: calc(100vw * 313 / 768) auto;
     grid-auto-flow: dense;
-    gap: var(--spacing-12);
+    gap: var(--length-12);
     align-items: stretch;
 
     & .image-grid-2 {
@@ -172,7 +179,7 @@
       width: calc(100% * 350 / 1110);
 
       & .prose {
-        margin-bottom: var(--spacing-64);
+        margin-bottom: var(--length-64);
       }
     }
   }
@@ -193,7 +200,7 @@
     /* grid based on image-grid-3 relative size to grid container */
     grid-template-columns: auto calc(100% * 445 / 1110);
     grid-template-rows: calc(100% * 313 / 720) auto;
-    gap: var(--spacing-32);
+    gap: var(--length-32);
 
     & .image-grid-2 {
       picture {

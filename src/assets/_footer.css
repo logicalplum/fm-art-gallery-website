@@ -67,6 +67,10 @@
       display: flex;
       justify-content: space-between;
       gap: initial;
+
+      & .social {
+        flex: none;
+      }
     }
 
     & .content {
@@ -77,6 +81,7 @@
       max-width: var(--width-730);
 
       & h2 {
+        flex: none;
         width: clamp(
           var(--width-110),
           calc(100vw * 110 / 768),
@@ -85,6 +90,7 @@
       }
 
       & .prose {
+        flex: none;
         width: calc(100vw * 276 / 768);
         max-width: var(--width-430);
       }

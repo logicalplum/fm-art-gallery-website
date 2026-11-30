@@ -1,3 +1,40 @@
+body {
+  font: var(--font-7);
+  color: var(--gray-700);
+  background: var(--white);
+
+  & h1,
+  & h2,
+  & h3,
+  & h4 {
+    color: var(--gray-900);
+  }
+}
+
+.dark {
+  color: var(--white);
+  background: var(--gray-900);
+
+  & h1,
+  & h2,
+  & h3,
+  & h4 {
+    color: var(--white);
+  }
+}
+
+.gold {
+  color: var(--gray-900);
+  background: var(--gold-500);
+
+  & h1,
+  & h2,
+  & h3,
+  & h4 {
+    color: var(--gray-900);
+  }
+}
+
 img,
 picture,
 svg {
@@ -10,29 +47,6 @@ p,
 .prose {
   max-width: 42ch;
   font: var(--font-7);
-}
-
-:where(:not(.dark)) {
-  & .heading {
-    color: var(--gray-900);
-  }
-
-  & .prose {
-    color: var(--gray-700);
-  }
-}
-
-:where(.dark) {
-  background: var(--gray-900);
-  color: var(--white);
-
-  & .heading {
-    color: var(--white);
-  }
-
-  & .prose {
-    color: var(--white);
-  }
 }
 
 .container {

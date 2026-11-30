@@ -7,13 +7,8 @@
   --width-430: 26.875rem;
   --width-730: 45.625rem;
 
-  background: var(--gray-900);
   padding-top: var(--spacing-48);
   padding-bottom: var(--spacing-48);
-
-  & * {
-    color: var(--white);
-  }
 
   & .container {
     display: grid;
@@ -44,14 +39,6 @@
     & svg {
       width: var(--width-20);
     }
-  }
-}
-
-.location .footer {
-  background: var(--gold-500);
-
-  & * {
-    color: var(--gray-900);
   }
 }
 

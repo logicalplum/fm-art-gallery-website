@@ -136,20 +136,22 @@
     & .hero {
       display: grid;
       grid-template-columns: 1fr max-content 1fr;
+      align-items: stretch;
       width: 100%;
       height: var(--image-height);
       background: var(--white);
 
-      & .inverter {
-        width: auto;
-        background: var(--white);
-        mix-blend-mode: difference;
-        z-index: 10;
+      & picture {
+        width: fit-content;
       }
+    }
 
-      & .spacer {
-        width: auto;
-      }
+    & .hero::before {
+      content: "";
+      width: 100%;
+      background: var(--white);
+      mix-blend-mode: difference;
+      z-index: 10;
     }
 
     & .container {

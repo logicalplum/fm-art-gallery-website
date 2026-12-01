@@ -1,12 +1,14 @@
 .home {
   --length-100: 6.25rem;
   --length-120: 7.5rem;
+  --length-180: 11.25rem;
   --length-360: 22.5rem;
   --length-800: 50rem;
+  --main-gap: min(calc(100vw * 100 / 375), var(--length-100));
 
   & .main-header {
     width: 100%;
-    margin-bottom: var(--length-100);
+    margin-bottom: var(--main-gap);
 
     & .hero {
       width: 100%;
@@ -15,16 +17,16 @@
 
     & .heading {
       width: min(80%, 20rem);
-      margin-bottom: clamp(var(--length-32), 16vw, var(--length-48));
+      margin-bottom: min(calc(100vw * 32 / 375), var(--length-48));
     }
 
     & .prose {
-      margin-bottom: clamp(var(--length-32), 16vw, var(--length-64));
+      margin-bottom: min(calc(100vw * 32 / 375), var(--length-48));
     }
   }
 
   & .gallery {
-    margin-bottom: var(--length-100);
+    margin-bottom: var(--main-gap);
 
     & .heading {
       font: var(--font-3);
@@ -62,11 +64,11 @@
 
 @media (--tablet) {
   .home {
+    --main-gap: min(calc(100vw * 120 / 768), var(--length-120));
+
     & .main-header {
       --image-width: calc(100vw * 437 / 768);
       --image-height: calc(700 * var(--image-width) / 437);
-
-      margin-bottom: var(--length-120);
 
       & .hero {
         position: absolute;
@@ -98,6 +100,7 @@
       width: 100%;
       flex-direction: row;
       justify-content: space-between;
+      margin-bottom: var(--length-12);
 
       & .gallery-header {
         flex-basis: calc(100vw * 223 / 768);
@@ -130,6 +133,8 @@
 
 @media (--desktop) {
   .home {
+    --main-gap: min(calc(100vw * 180 / 1250), var(--length-180));
+
     & .main-header {
       --image-height: var(--length-800);
       --image-width: auto;
@@ -190,6 +195,8 @@
     }
 
     & .gallery-top {
+      margin-bottom: var(--length-32);
+
       & .gallery-header {
         flex-basis: calc(100% * 350 / 1110);
         justify-content: center;

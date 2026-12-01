@@ -1,4 +1,5 @@
 .button {
+  --length-260: 16.25rem;
 
   display: flex;
   width: var(--length-260);

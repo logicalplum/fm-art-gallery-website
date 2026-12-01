@@ -27,6 +27,7 @@ npm-debug.log*
 /dist
 /.next
 /out
+/_site
 
 # IDEs and editors
 /.idea

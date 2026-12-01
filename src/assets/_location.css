@@ -22,7 +22,7 @@
       }
     }
 
-    & .container {
+    & .page-nav {
       margin-top: var(--margin-top);
       height: calc(var(--map-height) - var(--margin-top));
     }

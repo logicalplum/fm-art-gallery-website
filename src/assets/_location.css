@@ -70,7 +70,7 @@
         width: min(calc(100vw * 223 / 768), var(--length-350));
       }
 
-      & .prose {
+      & address.prose {
         flex: none;
         width: min(calc(100vw * 398 / 768), var(--length-540));
       }
@@ -83,7 +83,18 @@
 }
 
 @media (--desktop) {
-  .location .slice-map {
-    --map-height: calc(100vw * 600 / 1440);
+  .location {
+    & .slice-map {
+      --map-height: calc(100vw * 600 / 1440);
+    }
+
+    & .slice-location {
+      & .city {
+        margin-top: var(--length-24);
+      }
+      & .text {
+        margin-top: var(--length-32);
+      }
+    }
   }
 }

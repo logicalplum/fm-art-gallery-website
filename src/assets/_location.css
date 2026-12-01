@@ -4,10 +4,10 @@
   --length-540: 33.75rem;
 
   & .slice-map {
-    --map-height: calc(100vw * 550 / 375);
+    --map-height: calc(var(--design-px) * 550);
     --margin-top: clamp(
       var(--length-10),
-      calc(100vw * 10 / 375),
+      calc(var(--design-px) * 10),
       var(--length-16)
     );
 
@@ -18,6 +18,7 @@
       height: var(--map-height);
 
       & img {
+        height: 100%;
         object-fit: cover;
       }
     }
@@ -53,12 +54,12 @@
 @media (--tablet) {
   .location {
     & .slice-map {
-      --map-height: calc(100vw * 600 / 768);
+      --map-height: calc(var(--design-px) * 600);
       --margin-top: var(--length-16);
     }
 
     & .slice-location {
-      padding: min(calc(100vw * 80 / 768), var(--length-130)) 0;
+      padding: min(calc(var(--design-px) * 80), var(--length-130)) 0;
 
       & .container {
         display: flex;
@@ -67,12 +68,12 @@
 
       & .heading {
         flex: none;
-        width: min(calc(100vw * 223 / 768), var(--length-350));
+        width: min(calc(var(--design-px) * 223), var(--length-350));
       }
 
       & address.prose {
         flex: none;
-        width: min(calc(100vw * 398 / 768), var(--length-540));
+        width: min(calc(var(--design-px) * 398), var(--length-540));
       }
 
       & .street {
@@ -85,10 +86,20 @@
 @media (--desktop) {
   .location {
     & .slice-map {
-      --map-height: calc(100vw * 600 / 1440);
+      --map-height: calc(var(--design-px) * 685);
     }
 
     & .slice-location {
+      & .heading {
+        flex: none;
+        width: calc(var(--design-px) * 350);
+      }
+
+      & address.prose {
+        flex: none;
+        width: calc(var(--design-px) * 540);
+      }
+
       & .city {
         margin-top: var(--length-24);
       }

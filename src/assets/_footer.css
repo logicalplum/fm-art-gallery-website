@@ -54,12 +54,12 @@
     /* padding */
     padding-top: clamp(
       var(--length-48),
-      calc(100vw * 48 / 768),
+      calc(var(--design-px) * 48),
       var(--length-80)
     );
     padding-bottom: clamp(
       var(--length-48),
-      calc(100vw * 60 / 768),
+      calc(var(--design-px) * 60),
       var(--length-80)
     );
 
@@ -77,22 +77,44 @@
       display: flex;
       justify-content: space-between;
       gap: initial;
-      width: calc(100vw * 450 / 768);
+      width: calc(var(--design-px) * 450);
       max-width: var(--length-730);
 
       & h2 {
         flex: none;
         width: clamp(
           var(--length-110),
-          calc(100vw * 110 / 768),
+          calc(var(--design-px) * 110),
           var(--length-160)
         );
       }
 
       & .prose {
         flex: none;
-        width: calc(100vw * 276 / 768);
+        width: calc(var(--design-px) * 276);
         max-width: var(--length-430);
+      }
+    }
+  }
+}
+
+@media (--desktop) {
+  .footer {
+    /* padding */
+    padding-top: calc(var(--design-px) * 80);
+    padding-bottom: calc(var(--design-px) * 80);
+
+    & .content {
+      width: calc(var(--design-px) * 730);
+
+      & h2 {
+        flex: none;
+        width: calc(var(--design-px) * 160);
+      }
+
+      & .prose {
+        flex: none;
+        width: calc(var(--design-px) * 430);
       }
     }
   }

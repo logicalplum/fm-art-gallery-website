@@ -29,8 +29,11 @@
   --font-7: 300 1.125rem/1.4 "Outfit", sans-serif;
   --letter-spacing-loose: 0.181818em;
 
+  /* design reference pixel */
+  --design-px: calc(100vw / 375);
+
   /* container */
-  --container-vw: calc(100vw * 343 / 375);
+  --container-vw: calc(343 * var(--design-px));
   --container-cap: calc(40rem * 688 / 768);
 }
 
@@ -43,7 +46,8 @@
 
 @media (--tablet) {
   :root {
-    --container-vw: calc(100vw * 688 / 768);
+    --design-px: calc(100vw / 768);
+    --container-vw: calc(688 * var(--design-px));
     --container-cap: calc(1110rem / 16);
     --font-3:
       900 clamp(3.125rem, 6.5vw, 3.75rem)/0.9 "Big Shoulders Display",
@@ -54,6 +58,8 @@
 /* desktop */
 @media (--desktop) {
   :root {
+    --design-px: min(calc(100vw / 1248), 1px);
+    --container-vw: calc(1110 * var(--design-px));
     --font-2: 900 4.375rem/1 "Big Shoulders Display", sans-serif;
     --font-3: 900 3.75rem/1 "Big Shoulders Display", sans-serif;
   }

@@ -4,7 +4,7 @@
   --length-180: 11.25rem;
   --length-360: 22.5rem;
   --length-800: 50rem;
-  --main-gap: min(calc(100vw * 100 / 375), var(--length-100));
+  --main-gap: min(calc(var(--design-px) * 100), var(--length-100));
   --gallery-gap: var(--length-16);
 
   & .main-header {
@@ -18,11 +18,11 @@
 
     & .heading {
       width: min(80%, 20rem);
-      margin-bottom: min(calc(100vw * 32 / 375), var(--length-48));
+      margin-bottom: min(calc(var(--design-px) * 32), var(--length-48));
     }
 
     & .prose {
-      margin-bottom: min(calc(100vw * 32 / 375), var(--length-48));
+      margin-bottom: min(calc(var(--design-px) * 32), var(--length-48));
     }
   }
 
@@ -75,9 +75,9 @@
 
 @media (--tablet) {
   .home {
-    --main-gap: min(calc(100vw * 120 / 768), var(--length-120));
-    --gallery-gap: max(var(--length-12), calc(100vw * 12 / 768));
-    --image-width: calc(100vw * 437 / 768);
+    --main-gap: min(calc(var(--design-px) * 120), var(--length-120));
+    --gallery-gap: max(var(--length-12), calc(var(--design-px) * 12));
+    --image-width: calc(var(--design-px) * 437);
     --image-height: calc(700 * var(--image-width) / 437);
 
     & .main-header {
@@ -99,7 +99,7 @@
       }
 
       & .heading-group {
-        width: calc(100vw * 339 / 768);
+        width: calc(var(--design-px) * 339);
       }
 
       & .heading {
@@ -109,6 +109,15 @@
 
     & .gallery {
       gap: var(--gallery-gap);
+
+      & picture {
+        height: 100%;
+      }
+
+      & img {
+        height: 100%;
+        object-fit: cover;
+      }
     }
 
     & .gallery-top {
@@ -117,7 +126,7 @@
       justify-content: space-between;
 
       & .gallery-header {
-        flex-basis: calc(100vw * 223 / 768);
+        flex-basis: calc(var(--design-px) * 223);
       }
 
       & .your-day-break {
@@ -126,7 +135,7 @@
 
       & .image-grid-1 {
         flex: none;
-        width: calc(100vw * 398 / 768);
+        width: calc(var(--design-px) * 398);
       }
     }
 
@@ -137,10 +146,10 @@
       align-items: stretch;
 
       & .bottom-left {
-        flex-basis: calc(100vw * 398 / 768);
+        flex-basis: calc(var(--design-px) * 398);
       }
       & .bottom-right {
-        flex-basis: calc(100vw * 280 / 768);
+        flex-basis: calc(var(--design-px) * 280);
       }
       & .be-inspired {
         height: 100%;
@@ -151,8 +160,8 @@
 
 @media (--desktop) {
   .home {
-    --main-gap: min(calc(100vw * 180 / 1248), var(--length-180));
-    --gallery-gap: min(calc(100vw * 32 / 1248), var(--length-32));
+    --main-gap: min(calc(var(--design-px) * 180), var(--length-180));
+    --gallery-gap: min(calc(var(--design-px) * 32), var(--length-32));
     --image-height: var(--length-800);
     --image-width: auto;
 
@@ -225,21 +234,11 @@
     }
 
     & .gallery-bottom {
-      /* grid based on image-grid-3 relative size to grid container */
-      grid-template-columns: auto calc(100% * 445 / 1110);
-      grid-template-rows: calc(100% * 313 / 720) auto;
-      gap: var(--length-32);
-
       & .bottom-left {
-        & picture {
-          height: 100%;
-        }
-
-        & img {
-          width: auto;
-          height: 100%;
-          object-fit: cover;
-        }
+        flex-basis: calc(var(--design-px) * 635);
+      }
+      & .bottom-right {
+        flex-basis: calc(var(--design-px) * 445);
       }
     }
   }

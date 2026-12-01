@@ -37,6 +37,7 @@
 
     & svg {
       width: var(--length-20);
+      aspect-ratio: 1 / 1;
     }
   }
 }

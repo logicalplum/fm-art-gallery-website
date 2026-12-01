@@ -1,7 +1,6 @@
 ---
 layout: layout.liquid
 title: Location
-theme: dark
 ---
 <main>
   <div class="slice-map">
@@ -9,12 +8,12 @@ theme: dark
       include ./picture.liquid, name: 'image-map',
       format: 'png', alt: 'Close up map of Newport, Rhode Island, with a pin on Modern Art Gallery’s location'
     %}
-    <nav class="container" aria-label="page">
+    <nav class="container page-nav" aria-label="page">
       {% include button, label: 'Back to Home', route: '/', reverse: true %}
     </nav>
   </div>
-  <div class="slice-location">
-    <div class="container">
+  <div class="slice-location dark">
+    <div class="container location-container">
       <h1 class="heading">Our Location</h1>
       <div class="prose">
         <div class="street">99 King Street</div>

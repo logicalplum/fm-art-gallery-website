@@ -3,7 +3,7 @@ layout: layout.liquid
 title: Home
 ---
 <main>
-  <header class="header">
+  <header class="main-header">
     <div class="hero">
       {%
         include ./picture.liquid, name: 'image-hero', alt: 'Two gallery
@@ -23,7 +23,7 @@ title: Home
             The arts in the collection of the Modern Art Gallery all started from a spark of inspiration. Will these
             pieces inspire you? Visit us and find out.
           </div>
-          <nav class="page-nav" aria-label="page">
+          <nav class="page-nav" aria-label="Primary">
             {% include button, label: 'Our Location', route: '/location' %}
           </nav>
         </div>
@@ -34,7 +34,7 @@ title: Home
   <div class="container">
     <section class="gallery">
       <div class="gallery-top">
-        <header class="intro">
+        <header class="gallery-header">
           <h2 class="heading">
             Your day<br class="your-day-break">
             at the gallery

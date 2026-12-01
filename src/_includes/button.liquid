@@ -3,10 +3,10 @@
 {% endif %}
 
 <a class="button {{ direction }}" href="{{ route }}">
-  <div class="name">
-    <div>{{ label }}</div>
-  </div>
-  <div class="arrow" aria-hidden="true">
+  <span class="name">
+    <span>{{ label }}</span>
+  </span>
+  <span class="arrow" aria-hidden="true">
     <svg>
       {% if reverse %}
           <use href="/assets/images/symbols.svg#icon-arrow-left"></use>
@@ -14,5 +14,5 @@
           <use href="/assets/images/symbols.svg#icon-arrow-right"></use>
       {% endif %}
     </svg>
-  </div>
+  </span>
 </a>

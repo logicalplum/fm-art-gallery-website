@@ -8,14 +8,14 @@ title: Location
       include ./picture.liquid, name: 'image-map',
       format: 'png', alt: 'Close up map of Newport, Rhode Island, with a pin on Modern Art Gallery’s location'
     %}
-    <nav class="container page-nav" aria-label="page">
+    <nav class="container page-nav" aria-label="Primary">
       {% include button, label: 'Back to Home', route: '/', reverse: true %}
     </nav>
   </div>
   <div class="slice-location dark">
     <div class="container">
       <h1 class="heading">Our Location</h1>
-      <div class="prose">
+      <address class="prose">
         <div class="street">99 King Street</div>
         <div class="city">
           Newport<br>
@@ -26,7 +26,7 @@ title: Location
           Our newly opened gallery is located near the Edward King House on 99 King Street, the Modern Art Gallery is
           free to all visitors and open seven days a week from 8am to 9pm.
         </p>
-      </div>
+      </address>
     </div>
   </div>
 </main>

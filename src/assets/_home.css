@@ -5,6 +5,7 @@
   --length-360: 22.5rem;
   --length-800: 50rem;
   --main-gap: min(calc(100vw * 100 / 375), var(--length-100));
+  --gallery-gap: var(--length-16);
 
   & .main-header {
     width: 100%;
@@ -26,6 +27,9 @@
   }
 
   & .gallery {
+    display: flex;
+    flex-direction: column;
+    gap: calc(2 * var(--gallery-gap));
     margin-bottom: var(--main-gap);
 
     & .heading {
@@ -38,25 +42,32 @@
   & .gallery-top {
     display: flex;
     flex-direction: column-reverse;
-    gap: var(--length-24);
+    gap: calc(1.5 * var(--gallery-gap));
     align-items: stretch;
-    margin-bottom: var(--length-32);
 
     & .gallery-header {
       display: flex;
       flex-direction: column;
-      justify-content: space-between;
+      justify-content: center;
     }
   }
 
   & .gallery-bottom {
-    display: grid;
-    gap: var(--length-16);
+    display: flex;
+    flex-direction: column;
+    gap: var(--gallery-gap);
+
+    & .bottom-right {
+      display: flex;
+      flex-direction: column;
+      gap: var(--gallery-gap);
+    }
 
     & .be-inspired {
       display: flex;
       flex-direction: column;
       justify-content: center;
+      justify-self: stretch;
       padding: var(--length-48) var(--length-24);
     }
   }
@@ -65,11 +76,11 @@
 @media (--tablet) {
   .home {
     --main-gap: min(calc(100vw * 120 / 768), var(--length-120));
+    --gallery-gap: max(var(--length-12), calc(100vw * 12 / 768));
+    --image-width: calc(100vw * 437 / 768);
+    --image-height: calc(700 * var(--image-width) / 437);
 
     & .main-header {
-      --image-width: calc(100vw * 437 / 768);
-      --image-height: calc(700 * var(--image-width) / 437);
-
       & .hero {
         position: absolute;
         top: 0;
@@ -96,15 +107,17 @@
       }
     }
 
+    & .gallery {
+      gap: var(--gallery-gap);
+    }
+
     & .gallery-top {
       width: 100%;
       flex-direction: row;
       justify-content: space-between;
-      margin-bottom: var(--length-12);
 
       & .gallery-header {
         flex-basis: calc(100vw * 223 / 768);
-        justify-content: space-between;
       }
 
       & .your-day-break {
@@ -118,14 +131,19 @@
     }
 
     & .gallery-bottom {
-      grid-template-columns: auto calc(100vw * 280 / 768);
-      grid-template-rows: calc(100vw * 313 / 768) auto;
-      grid-auto-flow: dense;
-      gap: var(--length-12);
+      flex-direction: row;
+      justify-content: space-between;
+      gap: var(--gallery-gap);
       align-items: stretch;
 
-      & .image-grid-2 {
-        grid-row: 1 / span 2;
+      & .bottom-left {
+        flex-basis: calc(100vw * 398 / 768);
+      }
+      & .bottom-right {
+        flex-basis: calc(100vw * 280 / 768);
+      }
+      & .be-inspired {
+        height: 100%;
       }
     }
   }
@@ -133,12 +151,12 @@
 
 @media (--desktop) {
   .home {
-    --main-gap: min(calc(100vw * 180 / 1250), var(--length-180));
+    --main-gap: min(calc(100vw * 180 / 1248), var(--length-180));
+    --gallery-gap: min(calc(100vw * 32 / 1248), var(--length-32));
+    --image-height: var(--length-800);
+    --image-width: auto;
 
     & .main-header {
-      --image-height: var(--length-800);
-      --image-width: auto;
-
       isolation: isolate;
 
       & .hero {
@@ -195,8 +213,6 @@
     }
 
     & .gallery-top {
-      margin-bottom: var(--length-32);
-
       & .gallery-header {
         flex-basis: calc(100% * 350 / 1110);
         justify-content: center;
@@ -214,7 +230,7 @@
       grid-template-rows: calc(100% * 313 / 720) auto;
       gap: var(--length-32);
 
-      & .image-grid-2 {
+      & .bottom-left {
         & picture {
           height: 100%;
         }

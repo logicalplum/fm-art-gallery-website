@@ -31,8 +31,8 @@ title: Home
     </div>
   </header>
 
-  <section class="gallery">
-    <div class="container">
+  <div class="container">
+    <section class="gallery">
       <div class="gallery-top">
         <header class="gallery-header">
           <h2 class="heading">
@@ -54,27 +54,29 @@ title: Home
         </div>
       </div>
       <div class="gallery-bottom">
-        <div class="image-grid-2">
+        <div class="bottom-left">
           {% include picture.liquid,
             name: 'image-grid-2',
             format: 'jpg',
             alt: 'A modernistic wooden bench invites visitors to sit and admire an abstract artwork'
           %}
         </div>
-        <div class="image-grid-3">
-          {% include picture.liquid,
-            name: 'image-grid-3',
-            format: 'jpg',
-            alt: 'Several visitors standing in the gallery loft, admiring the art works'
-          %}
-        </div>
-        <div class="dark be-inspired">
-          <h3 class="heading">Come & be inspired</h3>
-          <p class="prose">We’re excited to welcome you to our gallery and see how our collections influence you.</p>
+        <div class="bottom-right">
+          <div class="image-grid-3">
+            {% include picture.liquid,
+              name: 'image-grid-3',
+              format: 'jpg',
+              alt: 'Several visitors standing in the gallery loft, admiring the art works'
+            %}
+          </div>
+          <div class="dark be-inspired">
+            <h3 class="heading">Come & be inspired</h3>
+            <p class="prose">We’re excited to welcome you to our gallery and see how our collections influence you.</p>
+          </div>
         </div>
       </div>
-    </div>
-  </section>
+    </section>
+  </div>
 </main>
 <footer class="footer dark">
   {% include footer %}

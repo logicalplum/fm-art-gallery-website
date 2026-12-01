@@ -35,4 +35,21 @@
       aspect-ratio: 24 / 10;
     }
   }
+
+  &:focus-visible {
+    outline: solid 4px var(--gold-500);
+    outline-offset: 3px;
+  }
+
+  &:hover {
+    cursor: pointer;
+
+    & .name {
+      background: var(--gold-500);
+    }
+
+    & .arrow {
+      background: var(--gray-900);
+    }
+  }
 }

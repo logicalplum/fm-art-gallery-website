@@ -40,6 +40,27 @@
       aspect-ratio: 1 / 1;
     }
   }
+  & a {
+    display: block;
+  }
+
+  & a:focus-visible {
+    outline: solid 3px;
+    outline-color: var(--gold-500);
+    outline-offset: 3px;
+  }
+
+  &.gold a:focus-visible {
+    outline-color: var(--gray-900);
+  }
+
+  & a:hover {
+    color: var(--gold-500);
+  }
+
+  &.gold a:hover {
+    color: var(--white);
+  }
 }
 
 @media (--mobile) {

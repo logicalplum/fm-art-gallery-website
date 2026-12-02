@@ -85,8 +85,9 @@
 
 @media (--desktop) {
   .location {
-
     & .slice-location {
+      padding: calc(var(--design-px) * 130) 0;
+
       & .heading {
         flex: none;
         width: calc(var(--design-px) * 350);

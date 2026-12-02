@@ -40,6 +40,7 @@
       aspect-ratio: 1 / 1;
     }
   }
+
   & a {
     display: block;
   }
@@ -50,12 +51,12 @@
     outline-offset: 3px;
   }
 
-  &.gold a:focus-visible {
-    outline-color: var(--gray-900);
-  }
-
   & a:hover {
     color: var(--gold-500);
+  }
+
+  &.gold a:focus-visible {
+    outline-color: var(--gray-900);
   }
 
   &.gold a:hover {

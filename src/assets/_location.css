@@ -101,6 +101,7 @@
       & .city {
         margin-top: var(--length-24);
       }
+
       & .text {
         margin-top: var(--length-32);
       }

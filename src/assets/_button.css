@@ -37,9 +37,9 @@
   }
 
   &:focus-visible {
-    outline: solid 4px var(--gold-500);
-    outline-offset: 3px;
-    box-shadow: 0 0 1px 3px var(--gray-900);
+    outline: solid 3px var(--gray-900);
+    outline-offset: 0;
+    box-shadow: 0 0 0 7px var(--gold-500);
 
   }
 

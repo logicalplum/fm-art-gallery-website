@@ -136,6 +136,7 @@
       & .prose {
         flex: none;
         width: calc(var(--design-px) * 430);
+        font: var(--font-7);
       }
     }
   }

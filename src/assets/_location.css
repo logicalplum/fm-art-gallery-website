@@ -85,9 +85,6 @@
 
 @media (--desktop) {
   .location {
-    & .slice-map {
-      --map-height: calc(var(--design-px) * 685);
-    }
 
     & .slice-location {
       & .heading {

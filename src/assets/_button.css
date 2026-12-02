@@ -39,6 +39,7 @@
   &:focus-visible {
     outline: solid 4px var(--gold-500);
     outline-offset: 3px;
+    box-shadow: 0 0 0 4px var(--white);
   }
 
   &:hover {

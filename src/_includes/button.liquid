@@ -1,7 +1,6 @@
 {% if reverse %}
   {% assign direction = 'reverse' %}
 {% endif %}
-
 <a class="button {{ direction }}" href="{{ route }}">
   <span class="name">
     <span>{{ label }}</span>
@@ -9,9 +8,9 @@
   <span class="arrow" aria-hidden="true">
     <svg>
       {% if reverse %}
-          <use href="assets/images/symbols.svg#icon-arrow-left"></use>
+          <use href="{{ site.symbols | url }}#icon-arrow-left"></use>
       {%  else %}
-          <use href="assets/images/symbols.svg#icon-arrow-right"></use>
+          <use href="{{ site.symbols | url }}#icon-arrow-right"></use>
       {% endif %}
     </svg>
   </span>

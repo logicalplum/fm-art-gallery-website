@@ -3,7 +3,7 @@
     <h2>
       <span class="visually-hidden">Modern Art Gallery Admission and Hours</span>
       <svg class="logo" aria-hidden="true">
-        <use href="assets/images/symbols.svg#logo"></use>
+        <use href="{{ site.symbols | url }}#logo"></use>
       </svg>
     </h2>
     <div class="prose">
@@ -17,7 +17,7 @@
         <li>
           <a href="{{ social.url }}" aria-label="{{ social.name }}">
             <svg aria-hidden="true">
-              <use href="assets/images/symbols.svg#{{ social.icon }}" />
+              <use href="{{ site.symbols | url }}#{{ social.icon }}" />
             </svg>
           </a>
         </li>

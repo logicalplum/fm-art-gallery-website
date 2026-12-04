@@ -15,7 +15,7 @@ title: Home
         <h1 class="heading">
           <span class="visually-hidden">Modern Art Gallery</span>
           <svg class="logo" aria-hidden="true">
-            <use href="assets/images/symbols.svg#logo"></use>
+            <use href="{{ site.symbols | url }}#logo"></use>
           </svg>
         </h1>
         <div class="heading-body">
@@ -24,7 +24,7 @@ title: Home
             pieces inspire you? Visit us and find out.
           </div>
           <nav class="page-nav" aria-label="Primary">
-            {% include button, label: 'Our Location', route: 'location' %}
+            {% include button, label: 'Our Location', route: '/location' %}
           </nav>
         </div>
       </div>

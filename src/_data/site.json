@@ -2,5 +2,11 @@
   "breakpoint": {
     "tablet": "40rem",
     "desktop": "62rem"
-  }
+  },
+  "images": {
+    "mobile": "/assets/images/mobile/",
+    "tablet": "/assets/images/tablet/",
+    "desktop": "/assets/images/desktop/"
+  },
+  "symbols": "/assets/images/symbols.svg"
 }

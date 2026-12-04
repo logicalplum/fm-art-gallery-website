@@ -1,6 +1,6 @@
-{% assign mobile_name = 'assets/images/mobile/' | append: name %}
-{% assign tablet_name = 'assets/images/tablet/' | append: name %}
-{% assign desktop_name = 'assets/images/desktop/' | append: name %}
+{% assign mobile_name = site.images.mobile | append: name %}
+{% assign tablet_name = site.images.tablet | append: name %}
+{% assign desktop_name = site.images.desktop | append: name %}
 {% assign ext = format | default: 'jpg' %}
 {% assign type = 'image/' | append: ext | replace: 'jpg', 'jpeg' %}
 {% # assumes .webp and @2x for all images %}

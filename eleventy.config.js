@@ -1,7 +1,7 @@
+import { HtmlBasePlugin } from "@11ty/eleventy";
 import LightningCSS from "@11tyrocks/eleventy-plugin-lightningcss";
 
 export default function (eleventyConfig) {
-  console.log(process.env.ELEVENTY_RUN_MODE);
   eleventyConfig.setLiquidOptions({
     dynamicPartials: false,
     jsTruthy: true,
@@ -10,6 +10,7 @@ export default function (eleventyConfig) {
   if (process.env.ELEVENTY_RUN_MODE === "build") {
     eleventyConfig.setOutputDirectory("dist");
   }
+  eleventyConfig.addPlugin(HtmlBasePlugin);
   eleventyConfig.addPlugin(LightningCSS);
   eleventyConfig.addPassthroughCopy({
     "src/assets/fonts": "assets/fonts",

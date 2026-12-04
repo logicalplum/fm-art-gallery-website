@@ -76,13 +76,17 @@ Build with Node v24.21.0 and NPM 11.19.0.
 
 ```sh
 npm install
-npm serve           # localhost:8080
-npm build           # static output to ./dist/
-npm stylelint       # CSS lint
-npm stylelint:fix   # CSS lint fix
+npm serve               # localhost:8080
+npm run build           # static output to ./dist/
+npm run stylelint       # CSS lint
+npm run stylelint:fix   # CSS lint fix
 ```
 
-To rebuild SVG sprite (done once), de
+To rebuild SVG sprite (done once), update `incoming/svgs/symbols.svg` then run `svgo`:
+
+```sh
+npm run optimize:svg    # svgo creates optimized `src/assets/images/symbols.svg`
+```
 
 ### Intentional deviations from Figma design
 

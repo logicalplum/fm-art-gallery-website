@@ -48,12 +48,13 @@ The design for the art gallery website presents some interesting challenges for 
 - Bundle modern CSS with Lightning CSS (Eleventy module) for broad browser support
 - Self-host fonts converted to woff2 format
 - Convert images to webp format
-- Combine all SVGs into a single SVG sprite
+- Optimize SVGs with SVGO, combining them into a single SVG sprite
 - Use a common container that varies with screen width and matches at design points
 - Scale element sizes between breakpoints while matching at design points
 - Set breakpoints based on what breaks rather than the given design screen sizes
 - Use Claude Code to find problems, design discrepancies and suggest improvements
 - Use [Colour Contrast Analyzer (CCA)] to check color contrast compliance with WCAG 2.2 (AA)
+- Consider accessibility in implementing focus and hover states.
 
 ### Built with
 
@@ -63,9 +64,10 @@ The design for the art gallery website presents some interesting challenges for 
   - Grid
   - Blending
   - Custom Media Queries
-- [Lightning CSS](https://lightningcss.dev/)
+- [SVGO](https://svgo.dev/)
 - [Eleventy](https://www.11ty.dev/)
-- [Liquid template language](https://shopify.dev/docs/api/liquid)
+- [Liquid](https://liquidjs.com/index.html)
+- [Lightning CSS](https://lightningcss.dev/)
 - [GitHub Actions](https://docs.github.com/en/actions)
 
 ### Running it locally
@@ -80,6 +82,8 @@ npm stylelint       # CSS lint
 npm stylelint:fix   # CSS lint fix
 ```
 
+To rebuild SVG sprite (done once), de
+
 ### Intentional deviations from Figma design
 
 - Pulled in elements that Figma placed (marginally) out of the common container.
@@ -88,6 +92,7 @@ npm stylelint:fix   # CSS lint fix
 - Using CSS `mix-blend-mode: difference` to invert the "Modern Art Gallery" over the dark background rather than Figma's duplicated white text and mask, the dark background renders `#000` rather than `#151515` and the wordmark light color differs slightly.
 - Modified button focus ring to meet WCAG 3.0 contrast requirement. (Gold-500 vs. background is 2.5 or less.)
 - A few minor dimension deviations.
+- Optional Leaflet map is not implemented.
 
 ### What I learned
 
@@ -137,15 +142,15 @@ npm stylelint:fix   # CSS lint fix
 
 Though CSS source is split into several files, it would be easier to work with if it were broken down further so that each file had a single concern.
 
+Building the SVG sprite here is a manual process, combining individual `.svg` files into a single file, `src/assets/svgs/symbol.svg`, replacing fill colors with `currentColor`, giving each an `id`, the optimizing the result with `svgo`. This process could be scripted.
+
 ### Useful resources
 
-- [woff2 | GitHub](https://github.com/google/woff2)
-- [woff2 | Homebrew Formulae](https://formulae.brew.sh/formula/woff2#default)
-- [Colour Contrast Analyzer (CCA) | Vispero](https://vispero.com/lp/color-contrast-checker/)
-- [WebP | Google for Developers](https://developers.google.com/speed/webp/)
-
-- [Example resource 1](https://www.example.com) - This helped me for XYZ reason. I really liked this pattern and will use it going forward.
-- [Example resource 2](https://www.example.com) - This is an amazing article which helped me finally understand XYZ. I'd recommend it to anyone still learning this concept.
+- [woff2 | GitHub](https://github.com/google/woff2) - A useful command line tool for converting fonts from `ttf` or other formats to `woff2`.
+- [woff2 | Homebrew Formulae](https://formulae.brew.sh/formula/woff2#default) - Google's `woff2` package can be installed with `brew` for macOS.
+- [Colour Contrast Analyzer (CCA) | Vispero](https://vispero.com/lp/color-contrast-checker/) - My go-to for checking color contrast.
+- [WebP | Google for Developers](https://developers.google.com/speed/webp/) - Google's command line tool for converting images to `webp` format.
+- [Liquid reference | Shopify](https://shopify.dev/docs/api/liquid) - Shopify's Liquify reference provides practical guidance.
 
 ### AI Collaboration
 

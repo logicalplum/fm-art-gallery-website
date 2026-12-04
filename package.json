@@ -6,7 +6,7 @@
   "scripts": {
     "start": "eleventy --serve --watch",
     "build": "rimraf dist && eleventy",
-    "optimize:svg": "svgo --config svgo.config.js -i src/assets/svgs/symbols.svg -o src/assets/images/symbols.svg",
+    "optimize:svg": "svgo --config svgo.config.js -i raw/svgs/symbols.svg -o src/assets/images/symbols.svg",
     "stylelint": "stylelint \"src/**/*.css\"",
     "stylelint:fix": "stylelint --fix \"src/**/*.css\"",
     "clean": "rimraf dist"

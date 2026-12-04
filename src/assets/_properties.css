@@ -29,12 +29,17 @@
   --font-7: 300 1.125rem/1.4 "Outfit", sans-serif;
   --letter-spacing-loose: 0.181818em;
 
-  /* design reference pixel */
-  --design-px: calc(100vw / 375);
+  /* design scaling reference numbers -- scaling stops at 1248px viewport */
+  --mpx: 375;
+  --tpx: 768;
+  --dpx: 1248;
 
-  /* container */
-  --container-vw: calc(343 * var(--design-px));
-  --container-cap: calc(40rem * 688 / 768);
+  /* container - stop scaling at 40rem breakpoint*/
+  --container-cap: calc(40rem * 688 / var(--tpx));
+  --container-vw: min(calc(100vw * 343 / var(--mpx)), var(--container-cap));
+
+  /* design reference pixel */
+  --design-px: calc(100vw / var(--mpx));
 }
 
 /* breakpoints -- update _data/site.json when changing */
@@ -46,9 +51,9 @@
 
 @media (--tablet) {
   :root {
-    --design-px: calc(100vw / 768);
-    --container-vw: calc(688 * var(--design-px));
-    --container-cap: calc(1110rem / 16);
+    --design-px: calc(100vw / var(--tpx));
+    --container-cap: calc(62rem * 1110 / var(--dpx));
+    --container-vw: min(calc(100vw * 688 / var(--tpx)), var(--container-cap));
     --font-3:
       900 clamp(3.125rem, 6.5vw, 3.75rem)/0.9 "Big Shoulders Display",
       sans-serif;
@@ -58,8 +63,9 @@
 /* desktop */
 @media (--desktop) {
   :root {
-    --design-px: min(calc(100vw / 1248), 1px);
-    --container-vw: calc(1110 * var(--design-px));
+    --design-px: min(calc(100vw / var(--dpx)), 1px);
+    --container-cap: calc(1110rem / 16);
+    --container-vw: min(calc(100vw * 1110 / var(--dpx)), var(--container-cap));
     --font-2: 900 4.375rem/1 "Big Shoulders Display", sans-serif;
     --font-3: 900 3.75rem/1 "Big Shoulders Display", sans-serif;
   }
